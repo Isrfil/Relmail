@@ -1,0 +1,15 @@
+name = "relaymail-worker"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+ALLOWED_DOMAINS = "yourdomain.com"
+RETENTION_HOURS = "24"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "relaymail-db"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[triggers]
+crons = ["0 * * * *"]

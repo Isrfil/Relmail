@@ -1,0 +1,6 @@
+{
+  "name": "RelayMail",
+  "description": "Free disposable temporary email inbox with instant verification code detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
